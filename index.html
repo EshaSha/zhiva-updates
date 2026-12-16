@@ -72,7 +72,7 @@
         <div class="phone">
           <div class="phone-screen">
             <span class="notch" aria-hidden="true"></span>
-            <img class="phone-shot" src="app-screen.jpg" width="900" height="1950" alt="Главный экран приложения ЖИВА: вес, дневной отчёт, цикл и тренировки">
+            <img class="phone-shot" src="screens/dashboard.jpg" width="900" height="1950" alt="Главный экран приложения ЖИВА: вес, дневной отчёт, цикл и тренировки">
           </div>
         </div>
       </div>
@@ -81,39 +81,279 @@
     <section class="features wrap" id="features" aria-labelledby="features-title">
       <div class="section-head">
         <h2 id="features-title">Возможности</h2>
+        <p>Коротко обо всём, что уже есть в приложении</p>
       </div>
 
-      <div class="feature-grid">
-        <article class="feature">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+      <div class="feature-rows">
+        <article class="feature-row tone-teal">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           </span>
-          <h3>Вес и отчёты</h3>
-          <p>График веса, средненедельный тренд, симптомы, лекарства и напоминания.</p>
+            <h3>Главный экран</h3>
+            <ul class="feat-list">
+            <li>Виджеты: вес, дневной отчёт, цикл, тренировки и абонемент, лекарства на сегодня, отчёты.</li>
+            <li>Порядок виджетов меняется перетаскиванием.</li>
+            <li>Быстрые кнопки воды и переходы в питание, тренировки, цикл и настройки.</li>
+            <li>Синхронизация Health Connect прямо с главного экрана.</li>
+          </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/dashboard.jpg" aria-label="Запись экрана: все виджеты главного экрана и перетаскивание">
+                  <source src="screens/demo-dashboard.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
         </article>
-
-        <article class="feature">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
-          </span>
-          <h3>Питание и тренировки</h3>
-          <p>Дневник еды, КБЖУ и лимит калорий. Упражнения, подходы, вес и абонемент.</p>
+        <article class="feature-row tone-amber is-reversed">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 3v6M9 3v6M7.5 3v18"/><path d="M17 21V3c-2 1.5-3 4-3 7h3"/></svg>
+            </span>
+            <h3>Питание</h3>
+            <ul class="feat-list">
+              <li>Дневная сумма КБЖУ, лимит калорий и ориентиры по белкам, жирам и углеводам.</li>
+              <li>Приёмы пищи: свои названия, порядок, архив и восстановление.</li>
+              <li>Реестр продуктов: поиск, избранное, редактирование и удаление.</li>
+              <li>Добавление в граммах или порциях; свои продукты на 100 г или порцию.</li>
+              <li>Сканирование штрихкода и поиск в Open Food Facts (нужен интернет).</li>
+              <li>Навигация по датам, редактирование и удаление записей.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-nutrition.jpg" aria-label="Запись экрана: раскрытие приёма пищи, настройки питания, реестр продуктов и добавление продукта">
+                  <source src="screens/demo-nutrition.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
         </article>
-
-        <article class="feature">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 1 1 8.5 3.5a7 7 0 0 0 12 12Z"/></svg>
-          </span>
-          <h3>Сон и энергия</h3>
-          <p>Качество сна и энергия утром, днём и вечером. Видно, как ритм влияет на силы.</p>
+        <article class="feature-row tone-pink">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg>
+            </span>
+            <h3>Тренировки</h3>
+            <ul class="feat-list">
+              <li>Простой режим: факт тренировки, тип (верх/низ/всё тело), тяжесть 1–10, самочувствие.</li>
+              <li>Расширенный режим: группы, упражнения, повторы и вес.</li>
+              <li>Реестр упражнений: поиск, переименование, удаление, история и последний результат.</li>
+              <li>Статистика за неделю, месяц, год или свой период и экспорт в PDF.</li>
+              <li>Абонемент: остаток тренировок, потрачено до начала учёта, продление.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-workout.jpg" aria-label="Запись экрана: подстановка прошлого веса, история в реестре и добавление упражнения">
+                  <source src="screens/demo-workout.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
         </article>
-
-        <article class="feature">
-          <span class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v6h-6"/></svg>
+        <article class="feature-row tone-violet is-reversed">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+            </span>
+            <h3>Вес и отчёты</h3>
+            <ul class="feat-list">
+              <li>Добавление веса с главного экрана или из отчёта, изменение за неделю.</li>
+              <li>Интерактивный график: масштаб жестами и подсказка по точке.</li>
+              <li>Средненедельный вес и тренд в процентах.</li>
+              <li>Список отчётов по датам с удалением.</li>
+              <li>Статистика по неделям: вес, тренировки, энергия, шаги, сон, калории, голод, вода, кофеин, добавки, симптомы, работа.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-weight.jpg" aria-label="Запись экрана: добавление веса и переход к динамике веса">
+                  <source src="screens/demo-weight.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-teal">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 1 1 8.5 3.5a7 7 0 0 0 12 12Z"/></svg>
+            </span>
+            <h3>Цикл</h3>
+            <ul class="feat-list">
+              <li>Календарь с отметками дней менструации.</li>
+              <li>День цикла, фаза и подсказка, фертильные и ожидаемые дни, задержка.</li>
+              <li>Отметка ПА по дням.</li>
+              <li>Средняя длина цикла и длительность менструации.</li>
+              <li>Блок скрыт для мужского профиля.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-cycle.jpg" aria-label="Запись экрана: отметка дня цикла, ПА и переход на экран цикла">
+                  <source src="screens/demo-cycle.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-amber is-reversed">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m10.5 3.5 10 10a4.95 4.95 0 0 1-7 7l-10-10a4.95 4.95 0 0 1 7-7Z"/><path d="m8.5 8.5 7 7"/></svg>
+            </span>
+            <h3>Лекарства и напоминания</h3>
+            <ul class="feat-list">
+              <li>Лекарства и БАДы: название, дозировка, активность.</li>
+              <li>Несколько приёмов в день — каждый отмечается отдельно.</li>
+              <li>Расписание: ежедневно, по дням недели или каждые N дней; до, вместе или после еды.</li>
+              <li>Push-напоминания с повтором каждые 15 минут до отметки «Принял».</li>
+              <li>Отметки на главном и в отчёте, сводка в статистике; проверка разрешений.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-meds.jpg" aria-label="Запись экрана: добавление лекарства, напоминание и отметка в виджете">
+                  <source src="screens/demo-meds.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-green">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h8M18 6h2M4 12h4M12 12h8M4 18h10M20 18h0"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            </span>
+            <h3>Настройки и оформление</h3>
+            <ul class="feat-list">
+              <li>Профиль: пол, возраст, рост, вес и параметры цикла.</li>
+              <li>Выбор блоков отчёта; тренировки можно упростить или отключить.</li>
+              <li>Три своих объёма кнопок воды и настройки абонемента.</li>
+              <li>Тёмная или светлая тема и 8 цветовых палитр.</li>
+              <li>Пошаговый онбординг с загрузкой резервной копии.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-settings.jpg" aria-label="Запись экрана: темы, оформление, профиль, настройки отчёта и онбординг">
+                  <source src="screens/demo-settings.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-green is-reversed">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M7 5H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><path d="m8 14 2.5 2.5L16 11"/></svg>
+            </span>
+            <h3>Дневник самочувствия</h3>
+            <ul class="feat-list">
+              <li>Отчёт за любую дату: вес, шаги, сон (часы, качество, дневная сонливость).</li>
+              <li>Энергия и голод по времени суток; вода и счётчик эспрессо.</li>
+              <li>Питание и КБЖУ подтягиваются из дневника питания; добавки и лекарства.</li>
+              <li>Симптомы: мышечная боль, сухость кожи, тревожность, апатия, тяга к сладкому, головная боль (время, сила, что помогло).</li>
+              <li>Тренировка, работа (выходной, часы, нагрузка) и заметки с голосовым вводом.</li>
+              <li>Часть данных можно не отслеживать — всё регулируется в настройках.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-report.jpg" aria-label="Запись экрана: прокрутка дневного отчёта вниз и вверх">
+                  <source src="screens/demo-report.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-violet">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6Z"/><rect x="9" y="11" width="6" height="5" rx="1.5"/><path d="M10.5 11V9.5a1.5 1.5 0 0 1 3 0V11"/></svg>
+            </span>
+            <h3>Данные и защита</h3>
+            <ul class="feat-list">
+              <li>Записи хранятся только на телефоне и зашифрованы.</li>
+              <li>Резервные копии защищены паролем (от 8 символов): вручную и автоматически раз в день; хранятся две последние копии.</li>
+              <li>Копию можно восстановить на этом же или новом телефоне.</li>
+              <li>Приложение закрывается биометрией или системным PIN/графическим ключом; содержимое скрыто в недавних и на скриншотах.</li>
+              <li>Все данные удаляются одной кнопкой; без аккаунта, облака, рекламы, аналитики и ИИ.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <img class="phone-shot" src="screens/settings.jpg" width="900" height="1950" loading="lazy" alt="Настройки приватности, защиты приложения и резервных копий">
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-pink is-reversed">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1Z"/><path d="M3 12h5l2-4 4 8 2-4h5"/></svg>
           </span>
-          <h3>Цикл — если актуально</h3>
-          <p>Календарь, фазы, фертильные дни и прогноз задержки. В профиле без цикла блок просто скрыт.</p>
+            <h3>Health Connect</h3>
+            <ul class="feat-list">
+            <li>Шаги и сон автоматически попадают в дневной отчёт.</li>
+            <li>Ручная синхронизация с главного экрана.</li>
+            <li>Подключение и отключение в настройках и при первом запуске.</li>
+            <li>Данные читаются локально и не отправляются разработчику.</li>
+          </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <img class="phone-shot" src="screens/health-connect.jpg" width="900" height="1950" loading="lazy" alt="Настройки Health Connect: подключение, статус синхронизации и открытие Health Connect">
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-row tone-green">
+          <div class="feature-copy">
+            <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5l-2-2"/><path d="M4 20v-5h5"/></svg>
+          </span>
+            <h3>Обновления и помощь</h3>
+            <ul class="feat-list">
+              <li>Проверка и установка обновлений в приложении с проверкой подписи; данные сохраняются.</li>
+              <li>Обратная связь: ошибка, идея или другое; до 5 скриншотов, логи (отключаемо), предпросмотр и отправка письмом или копированием.</li>
+              <li>Очистка логов.</li>
+              <li>Узнавать об обновлениях можно в Telegram-канале.</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="notch" aria-hidden="true"></span>
+                <video class="phone-shot" loop muted playsinline preload="none" poster="screens/poster-support.jpg" aria-label="Запись экрана: проверка обновлений, обратная связь, предпросмотр отчёта и очистка логов">
+                  <source src="screens/demo-support.mp4" type="video/mp4">
+                </video>
+              </div>
+            </div>
+          </div>
         </article>
       </div>
     </section>

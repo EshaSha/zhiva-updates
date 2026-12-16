@@ -97,3 +97,30 @@ async function updateVersionAndDownload() {
 if (versionNodes.length || downloadNodes.length) {
   updateVersionAndDownload();
 }
+
+const featureVideos = [...document.querySelectorAll(".feature-row video")];
+const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+
+if (featureVideos.length) {
+  if (reducedMotion?.matches) {
+    featureVideos.forEach((video) => {
+      video.controls = true;
+    });
+  } else if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target;
+        if (entry.isIntersecting) {
+          void video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    }, { threshold: 0.15, rootMargin: "250px 0px" });
+    featureVideos.forEach((video) => observer.observe(video));
+  } else {
+    featureVideos.forEach((video) => {
+      void video.play().catch(() => {});
+    });
+  }
+}
